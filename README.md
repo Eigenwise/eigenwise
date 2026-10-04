@@ -1,29 +1,30 @@
-# Hi there! 👋 I'm Kenny
+# Hi, I'm Kenny 👋
 
-🚀 **15+ years** building software, the last several focused on **AI systems that survive production.**
-⚡ **Creator of [Atomic Agents](https://github.com/kennyvaneetvelde/atomic-agents)** – a framework for building AI agents with **full programmatic control, minimal abstraction,** and **zero confusion.**
-❤️ Lover of **Quality Code** and **Good Architecture** built on **Solid Design Patterns.**
-🌐 I build in the open and write about AI in production at **[eigenwise.io](https://eigenwise.io)**.
+I've built software for over 15 years and AI systems for the last several. I build open-source tools, help teams get useful work out of AI, and write about what holds up in production at [eigenwise.io](https://eigenwise.io).
 
-## ✨ [Support My Work](https://www.paypal.me/KennyVaneetvelde)
-If you love what I do and want to support me, please consider [**donating**](https://www.paypal.me/KennyVaneetvelde). Your support is deeply appreciated & goes a long way in helping me keep building open-source tools and advancing the AI community!
+## Featured projects
 
-## 📝 Writing & Eigenwise
-I write about what actually holds up in production and what doesn't — agents, AI engineering, and architecture.
-- 📚 **[Read the writing →](https://eigenwise.io/writing)**
-- 📬 **[Newsletter →](https://eigenwise.io/newsletter)** — the occasional grounded dispatch
-- 🌐 **[eigenwise.io](https://eigenwise.io)** — everything in one place
+- **[Eigenwise Toolshed](https://github.com/Eigenwise/eigenwise-toolshed)**: six Claude Code plugins you can install separately. They cover repo maps, scoped rules, saved tasks, model access, usage monitoring and workspace setup. [Getting started](https://eigenwise.github.io/eigenwise-toolshed/getting-started/).
+- **[Atomic Agents](https://github.com/Eigenwise/atomic-agents)**: a modular framework for building AI agents with programmatic control.
+- **[Tesseron](https://github.com/tesseron-dev/tesseron)**: typed web-app actions for MCP-compatible AI agents, with a protocol, gateway and Claude Code plugin.
+- **[Whisperer](https://github.com/Eigenwise/groq_whisperer)**: a background script that uses Whisper on Groq to transcribe speech into other applications.
+- **[Video Frame Skipper](https://github.com/Eigenwise/video_frame_skipper)**: removes static frames from videos, including digital-art process recordings.
 
-## 💡 Featured Projects
-- [**Atomic Agents**](https://github.com/kennyvaneetvelde/atomic-agents) — a modular framework for building agentic AI with control, flexibility, and developer ownership.
-- [**Tesseron**](https://github.com/kennyvaneetvelde/tesseron) — expose typed web-app actions to MCP-compatible AI agents over WebSocket.
-- [**Whisperer**](https://github.com/KennyVaneetvelde/groq_whisperer) — a background script using Whisper on Groq to save me a ton of typing every day.
-- [**Video Frame Skipper**](https://github.com/KennyVaneetvelde/video_frame_skipper) — cuts duplicate frames out of digital-art process recordings for smooth, dead-moment-free videos.
+Sidequest is Toolshed's local task board. Every task saved as a ticket survives context compaction and new sessions, including its instructions, status and recorded progress. Record the decisions and next step there, then have the next session read the ticket. [Try Sidequest](https://eigenwise.github.io/eigenwise-toolshed/getting-started/sidequest/).
 
-## 🌱 Currently Exploring
-Always pushing **Atomic Agents** forward — plus **Multi-Agent Systems**, **Long-Term Memory**, **Custom Fine-Tuned Local Models**, and more.
+Toolshed's code is free and MIT-licensed. Donations are optional. Claude and any other model providers you use have their own costs.
 
-## 🔗 Elsewhere
-🌐 [eigenwise.io](https://eigenwise.io) · 💼 [LinkedIn](https://www.linkedin.com/in/kennyvaneetvelde) · 🐦 [X](https://x.com/Kenny_V) · ✍️ [Medium](https://medium.com/@kenny_v)
+## Writing
 
-Thanks for stopping by! 🚀
+I write about agents, AI engineering and software architecture.
+
+- [Articles](https://eigenwise.io/writing)
+- [Eigenwise newsletter](https://eigenwise.io/newsletter)
+
+## Support my work
+
+If you'd like to support maintenance of my open-source tools, you can use [GitHub Sponsors](https://github.com/sponsors/Eigenwise) or [Ko-fi](https://ko-fi.com/eigenwise). Donations are never required to install or use the Toolshed plugins.
+
+## Elsewhere
+
+[Eigenwise](https://eigenwise.io) · [LinkedIn](https://www.linkedin.com/in/kennyvaneetvelde) · [X](https://x.com/Kenny_V) · [Bluesky](https://bsky.app/profile/kennyvaneetvelde.bsky.social) · [Medium](https://medium.com/@kenny_v)
